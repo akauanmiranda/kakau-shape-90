@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kakau Shape 90</title>
+<meta name="description" content="Projeto Shape Kakau 90 — Disciplina, Constância e Evolução.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca"><span class="k">KAKAU</span><span class="s">SHAPE 90</span></div>
+  <small>Disciplina · Constância · Evolução</small>
+</header>
+<div id="atualizacao" class="alerta lima faixa" hidden>Nova versão disponível. <button data-a="atualizar">Atualizar agora</button></div>
+<main id="main"><p class="muted">Carregando…</p></main>
+<div id="timer" class="timer" hidden></div>
+<nav>
+  <button data-a="aba" data-aba="hoje"><span>●</span>Hoje</button>
+  <button data-a="aba" data-aba="calendario"><span>▦</span>Calendário</button>
+  <button data-a="aba" data-aba="progresso"><span>↗</span>Progresso</button>
+  <button data-a="aba" data-aba="comida"><span>◐</span>Comida</button>
+  <button data-a="aba" data-aba="mais"><span>≡</span>Mais</button>
+</nav>
+<div id="modal" class="modal" hidden><div class="caixa"></div></div>
+<div id="toast" class="toast" hidden></div>
+<noscript>Ative o JavaScript para usar o Kakau Shape 90.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
